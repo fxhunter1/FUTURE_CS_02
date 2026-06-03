@@ -69,30 +69,6 @@ I created a detailed awareness report that includes:
 
 The report is written in simple, non-technical language so any employee can understand it.
 
----
-
-## Repository Structure
-
-This repository contains all my work for Task 2:
-
-FUTURE_CS_02/
-├── README.md (this file - explains the whole project)
-├── evidence/
-│   ├── html_samples/ (HTML versions of the 3 emails)
-│   │   ├── netflix.html
-│   │   ├── delivery.html
-│   │   └── bank.html
-│   ├── netflix.txt (raw email text)
-│   ├── delivery.txt
-│   └── bank.txt
-└── report/
-    ├── Phishing_Awareness_Report.pdf (main report - the key deliverable)
-    ├── netflix_email.png (screenshot of Netflix email)
-    ├── delivery_email.png (screenshot of delivery email)
-    └── bank_email.png (screenshot of bank email)
-
----
-
 ## Prevention Tips for Employees
 
 Always check the sender's email address before reading any message. Look carefully at what comes after the @ symbol. If it does not match the real company domain, it is phishing.
